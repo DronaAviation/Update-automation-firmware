@@ -1,29 +1,13 @@
 {
-  "version": "v3.9.1",
+  "version": "v4.0.0",
   "firmwares": {
     "PRIMUSX2": {
-      "filename": "PRIMUSX2_3.0.0.hex",
-      "url": "https://github.com/DronaAviation/MagisV2/releases/download/v3.9.0/PRIMUSX2_3.0.0.hex"
+      "filename": "PRIMUSX2_4.0.0.hex",
+      "url": "https://github.com/DronaAviation/MagisV2/releases/download/v4.0.0/PRIMUSX2_4.0.0.hex"
     },
     "PRIMUS": {
-      "filename": "PRIMUS_X2_v1_3.9.1.hex",
-      "url": "https://github.com/DronaAviation/MagisV2/releases/download/v3.9.1/PRIMUS_X2_v1_3.9.1.hex"
-    },
-    "PRIMUS_V5_3.9.1.hex": {
-      "filename": "PRIMUS_V5_3.9.1.hex",
-      "url": "https://github.com/DronaAviation/MagisV2/releases/download/v3.9.1/PRIMUS_V5_3.9.1.hex"
-    },
-    "PRIMUSX2-CAM-2.2.0.hex": {
-      "filename": "PRIMUSX2-CAM-2.0.0.hex",
-      "url": "https://github.com/DronaAviation/MagisV2/releases/download/v2.0.0/PRIMUSX2-CAM-2.0.0.hex"
-    },
-    "PRIMUSV4": {
-      "filename": "PRIMUSV4_2.1.0.hex",
-      "url": "https://github.com/DronaAviation/MagisV2/releases/download/v3.9.1/PRIMUSV4_2.1.0.hex"
-    },
-    "PRIMUSX": {
-      "filename": "PRIMUSX_2.1.0.hex",
-      "url": "https://github.com/DronaAviation/MagisV2/releases/download/v3.9.1/PRIMUSX_2.1.0.hex"
+      "filename": "PRIMUS_X2_v1_4.0.0.hex",
+      "url": "https://github.com/DronaAviation/MagisV2/releases/download/v4.0.0/PRIMUS_X2_v1_4.0.0.hex"
     }
   }
 }
